@@ -1,4 +1,4 @@
-# Documentación del Sistema de Compras (`archivo.js`)
+# Documentación del Sistema de Compras (`compras.js`)
 
 Bienvenido a la Wiki oficial del proyecto. Aquí encontrarás la referencia técnica de las clases implementadas y el flujo de ejecución del sistema de carrito de compras en JavaScript.
 
