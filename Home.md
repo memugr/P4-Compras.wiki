@@ -8,7 +8,7 @@ Bienvenido a la Wiki oficial del proyecto. Aquí encontrarás la referencia téc
 1. [Clase `Producto`](#1-clase-producto)
 2. [Clase `Carrito`](#2-clase-carrito)
 3. [Clase `Usuario`](#3-clase-usuario)
-4. [Funcionamiento Final (`archivo.js`)](#4-funcionamiento-final-archivojs)
+4. [Funcionamiento Final (`compras.js`)](#4-funcionamiento-final-comprasjs)
 
 ---
 
@@ -64,7 +64,7 @@ Modela al cliente que interactúa con la tienda. Cada usuario posee su propio ca
 
 ---
 
-## 4. Funcionamiento Final (`archivo.js`)
+## 4. Funcionamiento Final (`compras.js`)
 
 Al ejecutar el archivo principal, se simula un flujo completo de compra paso a paso:
 
